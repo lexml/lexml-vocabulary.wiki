@@ -73,3 +73,8 @@ SELECT 'br;'||s.lexlabel || ';cbh;'|| replace(lib.name2lex(c.name),'cbh.','') as
 FROM dataset.vw_cbh c inner join dataset.vw_br_state_codes s
   ON c.uf=s.subdivision;
 ```
+----
+
+Uma versão de planilha mais amigável é oferecida na interface de planilha colaborativa, ver link no inicio deste documento.
+
+Os arquivos CSV são posteriormente transformados ou integrados aos arquivos XML RDF, consolidando a versão final de produção dos vocabulários.
