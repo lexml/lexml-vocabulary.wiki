@@ -45,7 +45,8 @@ Diagramas gerados pelos scripts abaixo através de https://yuml.me/diagram/scruf
 [F19 Publication Work]^---isA[F18 Serial Work]
 [F15 Complex Work]^---isA[F18 Serial Work]
 ```
-Traduzindo:
+
+## Tradução do 1-2
 
 ![](https://yuml.me/d1fec836.png)
 
