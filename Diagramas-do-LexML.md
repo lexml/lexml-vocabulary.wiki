@@ -2,6 +2,16 @@ Reproduzindo e adaptando diagramas do [LexML Parte 1 - Modelo de Referencia](htt
 
 Diagramas gerados pelos scripts abaixo através de https://yuml.me/diagram/scruffy/class/draw
 
+## Figura 0
+Na Wikipedia é apresentado [padrão FRBR](https://en.wikipedia.org/wiki/Functional_Requirements_for_Bibliographic_Records), que conceitua *obra intelectual*, *expressão da obra*, *manifestação da obra*, etc.
+
+![](http://filmstandards.org/fsc/images/8/81/Frbr-model-1.png)
+<!-- ![](https://upload.wikimedia.org/wikipedia/commons/8/80/FRBR-Group-1-entities-and-basic-relations.svg) -->
+
+Quando a obra é um artigo científico ou o texto de uma lei, a obra e sua "expressão original oficial" são identificadas por um [DOI](https://es.wikipedia.org/wiki/Identificador_de_objeto_digital) (artigo científico - [exemplo](http://doi.org/10.1080/19386389.2012.699834)) ou por uma URN LEX (lei - [exemplo](http://lexml.gov.br/urn/urn:lex:br:federal:lei:2008-06-19;11705))... Ao passo que livros não costumam usar DOI, mas ISBN, que se aplica apenas à manifestação da obra &mdash; livros capa dura, capa mole e eBook possuem ISBNs diferentes, apesar de possuírem o mesmo conteúdo.
+
+O padrão LexML permite a identificação unívoca de todos, *obra, expressão e manifestação*. 
+
 ## Figura 1
 
 ![](https://yuml.me/79e4a751.png)
