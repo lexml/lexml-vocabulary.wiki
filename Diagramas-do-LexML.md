@@ -47,7 +47,7 @@ Diagramas gerados pelos scripts abaixo através de https://yuml.me/diagram/scruf
 ```
 Traduzindo:
 
-![](https://yuml.me/6dac3314.png)
+![](https://yuml.me/d1fec836.png)
 
 ```
 [F1 Obra|Conceitos;Copyright]
