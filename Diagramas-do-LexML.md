@@ -36,6 +36,8 @@ Diagramas gerados pelos scripts abaixo através de https://yuml.me/diagram/scruf
 [F2 Expression]^---isA[F23 Expression Fragment]
 [F22 Self-contained Expression]^---isA[F24 Publication Expression]
 
+[F1 Work]-.->SeRealizaComo[F22 Self-contained Expression]
+
 [F1 Work]^---isA[F16 Container Work]
 [F1 Work]^---isA[F14 Individual Work]
 [F1 Work]^---isA[F15 Complex Work]
@@ -43,4 +45,26 @@ Diagramas gerados pelos scripts abaixo através de https://yuml.me/diagram/scruf
 [F19 Publication Work]^---isA[F18 Serial Work]
 [F15 Complex Work]^---isA[F18 Serial Work]
 ```
+Traduzindo:
+
+![](https://yuml.me/6dac3314.png)
+
+```
+[F1 Obra|Conceitos;Copyright]
+[F2 Expresssão|Símbolos]
+
+[F2 Expresssão]^---isA[F22 Expresssão auto-contida]
+[F2 Expresssão]^---isA[F23 Fragmento de Expresssão]
+[F22 Expresssão auto-contida]^---isA[F24 Expresssão Publicada]
+
+[F1 Obra]-.->SeRealizaComo[F22 Expresssão auto-contida]
+
+[F1 Obra]^---isA[F16 Container de Obra]
+[F1 Obra]^---isA[F14 Obra Individual]
+[F1 Obra]^---isA[F15 Obra Complexa]
+[F16 Container de Obra]^---isA[F19 Obra Publicada]
+[F19 Obra Publicada]^---isA[F18 Obra Seriada]
+[F15 Obra Complexa]^---isA[F18 Obra Seriada]
+```
+
 
