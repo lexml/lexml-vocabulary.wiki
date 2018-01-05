@@ -78,4 +78,6 @@ O padrão LexML permite a identificação unívoca de todos, *obra, expressão e
 [F15 Obra Complexa]^---isA[F18 Obra Seriada]
 ```
 
+-------
 
+Conferir nas definições do padrão FRBR quais as relações de composição. Por exemplo uma obra (F1) pode  ter uma ou mais expressões (F2)  ... Ver diagramas UML já esboçados, como por exemplo  https://wiki1.hbz-nrw.de/download/attachments/3900346/FRBRoo_Kernmodell.jpg?version=1&modificationDate=1325583563530
