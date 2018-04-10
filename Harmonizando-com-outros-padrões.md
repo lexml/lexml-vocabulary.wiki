@@ -14,3 +14,8 @@ Exemplos:
 
 * ...
 
+## Ver também
+
+* Wikidata
+* SchemaOrg
+* http://dev.iptc.org/IKOS
